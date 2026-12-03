@@ -19,7 +19,7 @@ No more scrolling through the move list or manually adding move numbers during v
 
 ## Installation
 
-1. [Download the extension ZIP](DOWNLOAD_LINK).
+1. [Download the extension ZIP](https://github.com/n1kunjcode/chess-recap-move-counter/releases/download/v1.1.3/Recap.Move.Counter.zip).
 2. Extract the ZIP file.
 3. Open Google Chrome and navigate to `chrome://extensions`.
 4. Enable **Developer mode** in the top-right corner.
