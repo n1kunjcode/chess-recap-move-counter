@@ -4,7 +4,7 @@ A lightweight Chrome extension that automatically displays the current move numb
 
 No more scrolling through the move list or manually adding move numbers during video editing. Install the extension and continue using your usual Chess.com recording setup.
 
-**[Download Extension](https://github.com/n1kunjcode/chess-recap-move-counter/releases/latest/download/chess-recap-move-counter.zip)**
+**[Download Extension](https://github.com/n1kunjcode/chess-recap-move-counter/releases/download/v1.1.3/Recap.Move.Counter.zip)**
 **[Watch Demo](https://youtu.be/nDFW1h5buUg)**
 
 ## Features
